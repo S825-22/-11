@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": "rubymod:ruby",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "RR",
+    " S",
+    " S"
+  ],
+  "result": {
+    "id": "rubymod:ruby_hoe",
+    "count": 1
+  }
+}

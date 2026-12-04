@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "R": "rubymod:ruby",
+    "B": "rubymod:ruby_block"
+  },
+  "pattern": [
+    " R ",
+    "RBR",
+    " R "
+  ],
+  "result": {
+    "id": "rubymod:ruby_healing_block",
+    "count": 1
+  }
+}

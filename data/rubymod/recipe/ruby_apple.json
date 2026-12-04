@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "rubymod:ruby",
+    "A": "minecraft:apple"
+  },
+  "pattern": [
+    " R ",
+    "RAR",
+    " R "
+  ],
+  "result": {
+    "id": "rubymod:ruby_apple",
+    "count": 1
+  }
+}
